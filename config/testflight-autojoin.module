@@ -1,0 +1,9 @@
+#!name=Tự Động Tham Gia TestFlight (8 Ứng Dụng)
+#!desc=Tự động bắt phiên đăng nhập TestFlight đa tài khoản qua MITM và quét 2 bước nhận slot ngầm 8 link beta (Chrome, Facebook, Aloha, VilaNet, Notion, GitHub)
+
+[Script]
+Bat-Phien-TestFlight = type=http-request, pattern=^https:\/\/testflight\.apple\.com\/v3\/accounts\/[^/]+\/apps$, requires-body=0, timeout=20, script-path=https://raw.githubusercontent.com/bunnytaidai/scriptable-testflight-watcher-vi/main/config/testflight-autojoin-proxy.js
+San-Slot-TestFlight = type=cron, cronexp="*/3 * * * *", wake-system=1, timeout=20, script-path=https://raw.githubusercontent.com/bunnytaidai/scriptable-testflight-watcher-vi/main/config/testflight-autojoin-proxy.js
+
+[MITM]
+hostname = %APPEND% testflight.apple.com

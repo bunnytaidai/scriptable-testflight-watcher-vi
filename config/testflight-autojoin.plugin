@@ -1,0 +1,14 @@
+#!name = Tự Động Tham Gia TestFlight (8 Ứng Dụng)
+#!desc = Tự động bắt phiên đăng nhập TestFlight đa tài khoản qua MITM và quét 2 bước nhận slot ngầm 8 link beta (Chrome, Facebook, Aloha, VilaNet, Notion, GitHub)
+#!author = bunnytaidai
+#!homepage = https://github.com/bunnytaidai/scriptable-testflight-watcher-vi
+#!tag = TestFlight, AutoJoin, iOS
+#!icon = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/TestFlight.png
+#!date = 2026-12-07
+
+[Script]
+http-request ^https:\/\/testflight\.apple\.com\/v3\/accounts\/[^/]+\/apps$ script-path=https://raw.githubusercontent.com/bunnytaidai/scriptable-testflight-watcher-vi/main/config/testflight-autojoin-proxy.js, requires-body=false, timeout=20, tag=Bắt Phiên TestFlight
+cron "*/3 * * * *" script-path=https://raw.githubusercontent.com/bunnytaidai/scriptable-testflight-watcher-vi/main/config/testflight-autojoin-proxy.js, timeout=20, tag=Săn & Tự Tham Gia TestFlight
+
+[MITM]
+hostname = testflight.apple.com

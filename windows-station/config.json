@@ -1,0 +1,22 @@
+{
+  "stationHost": "0.0.0.0",
+  "stationPort": 8765,
+  "wdaBaseUrl": "http://127.0.0.1:8100",
+  "publicCheckTimeoutSec": 8,
+  "cronIntervalSec": 180,
+  "renewThresholdMinutes": 5,
+  "autoJoinViaWdaFallback": true,
+  "autoRenewViaWda": true,
+  "pinnedProducts": ["*"],
+  "receiptSyncEndpoints": {},
+  "testFlights": [
+    { "id": "LPQmtkUs", "appName": "Google Chrome" },
+    { "id": "C1a3MRG4", "appName": "Facebook" },
+    { "id": "Xh9VNQoA", "appName": "Aloha Browser – Private VPN" },
+    { "id": "2mcx1R3I", "appName": "VilaNet" },
+    { "id": "YSo8aVCS", "appName": "Notion: Notes, Tasks, AI" },
+    { "id": "m2kxP5cw", "appName": "Notion Agents" },
+    { "id": "CzpZHGuS", "appName": "Notion Calendar Next" },
+    { "id": "NLskzwi5", "appName": "GitHub" }
+  ]
+}

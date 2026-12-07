@@ -1,0 +1,15 @@
+{
+  "name": "testflight-windows-station",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Trạm tự động Windows cho iPhone zin (không cần Loon/Shadowrocket/MITM): quét 8 link TestFlight, bắt phiên & biên lai SK1/SK2 qua kxdevice instruments har, tự bấm Accept & tự gia hạn Sandbox qua WebDriverAgent (kxdevice test runwda)",
+  "scripts": {
+    "start": "node src/station.mjs serve",
+    "scan": "node src/station.mjs scan",
+    "capture-har": "node src/station.mjs capture-har",
+    "renew": "node src/station.mjs renew",
+    "devices": "node src/station.mjs devices",
+    "test": "node --test test/station.test.mjs"
+  }
+}

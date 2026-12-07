@@ -1,1 +1,10 @@
 .DS_Store
+node_modules/
+windows-station/data/
+*.har
+*.p12
+*.p8
+*.mobileprovision
+ios-app/**/.build/
+ios-app/**/build/
+DerivedData/
